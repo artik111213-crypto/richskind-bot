@@ -29,7 +29,7 @@ from aiogram.types import InlineKeyboardButton as Btn, InlineKeyboardMarkup as K
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
 
-BOT_TOKEN = "9178424752:AAE_PU4wA0GUpKGzYdcIoxBBPMIXbGAOqY4"
+BOT_TOKEN = os.getenv("BOT_TOKEN", "")
 OWNER_ID = 7488892379
 DATA_FILE = "bot_data.json"
 WARN_TIMES, COUNTDOWN_START, TG_ANON_BOT_ID = (15, 10), 5, 1087968824
